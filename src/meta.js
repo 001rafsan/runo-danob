@@ -17,6 +17,9 @@ const beast = e => (g, ink) => {
 };
 const PI = Math.PI;
 export default {
+  // the menu's mood (vibe.js) and the game's own place (public/home)
+  vibe: { name: 'danob', motif: 'leaves', start: 'দানব ডাকো', line: 'মাঠের ঘাসে লুকিয়ে আছে তোমার দানব', vars: { hot: '#ffd21f', ink: '#251a00', r: '22px', skew: '0deg', track: '.01em' }, keys: [['Enter', 'শুরু'], ['← →', 'কতজন'], ['Esc', 'মেনু']] },
+  home: { bg: '#07070a', ember: '#ffe27a', glow: [0.6, 0.9, 0.2], core: [1, 1, 0.6] },
   key: 'danob', tag: 'DANOB', top: 'CATCH · BATTLE', piece: 'দানব',
   trick: [.17, .55],
   showcase: [['r', '4'], ['b', '3'], ['g', '5'], ['y', '6'], ['o', '2'], ['r', '6'], ['b', '5'], ['g', '2'], ['y', '3'], ['x', 'back']],
